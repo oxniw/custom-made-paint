@@ -1,0 +1,23 @@
+{
+    "color": [
+        223,
+        255,
+        0
+    ],
+    "colortouse": [
+        0,
+        0,
+        0
+    ],
+    "color1": [
+        0,
+        0,
+        255
+    ],
+    "paint": [
+        "square",
+        "circle",
+        "copycolor",
+        "fill"
+    ]
+}
